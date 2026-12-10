@@ -207,7 +207,7 @@ local PATCH = {
 	kill_speed = true, -- shortens Creature.DEATH / FastClear.STRIKE
 	auto_roll  = true, -- script drives Roller.roll when the game's Auto Roll is on
 	spin       = true, -- getgc scan, instant Grades/Traits spin
-	anti_afk   = false, -- strips the game's Idled/AfkRejoin listeners
+	anti_afk   = true, -- strips the game's Idled/AfkRejoin listeners
 }
 
 -- ===== config =====
