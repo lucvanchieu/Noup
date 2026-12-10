@@ -207,7 +207,7 @@ local PATCH = {
 	kill_speed = true, -- shortens Creature.DEATH / FastClear.STRIKE
 	auto_roll  = true, -- script drives Roller.roll when the game's Auto Roll is on
 	spin       = true, -- getgc scan, instant Grades/Traits spin
-	anti_afk   = true, -- master switch for everything anti-AFK (CAUSED GOLD TO RESET: keep false)
+	anti_afk   = false, -- master switch for everything anti-AFK (CAUSED GOLD TO RESET: keep false)
 	afk_nudge  = false, -- only if anti_afk = true: own Idled listener + synthetic click
 	afk_strip  = false, -- only if anti_afk = true: strips the game's Idled/AfkRejoin listeners (most suspicious)
 }
