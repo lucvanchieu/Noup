@@ -1500,8 +1500,8 @@ local function patchRollSpeed()
 	end
 end
 
-local DEATH_LINGER = 0.05
-local STRIKE_DELAY = 0.03
+local DEATH_LINGER = 0.1
+local STRIKE_DELAY = 0.08
 
 local function heroes_module(name)
 	local heroes = ReplicatedStorage:FindFirstChild("Heroes")
