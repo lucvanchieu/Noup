@@ -203,11 +203,11 @@ local toggles = {}
 -- ===== DEBUG FLAGS: all OFF by default. Turn on ONE at a time (rejoin in between)
 -- to find which patch makes gold drop to 0. =====
 local PATCH = {
-	roll_speed = false, -- lowers roll cooldown to 0.08s
-	kill_speed = false, -- shortens Creature.DEATH / FastClear.STRIKE
-	auto_roll  = false, -- script drives Roller.roll when the game's Auto Roll is on
-	spin       = false, -- getgc scan, instant Grades/Traits spin
-	anti_afk   = false, -- master switch for everything anti-AFK (CAUSED GOLD TO RESET: keep false)
+	roll_speed = true, -- lowers roll cooldown to 0.08s
+	kill_speed = true, -- shortens Creature.DEATH / FastClear.STRIKE
+	auto_roll  = true, -- script drives Roller.roll when the game's Auto Roll is on
+	spin       = true, -- getgc scan, instant Grades/Traits spin
+	anti_afk   = true, -- master switch for everything anti-AFK (CAUSED GOLD TO RESET: keep false)
 	afk_nudge  = false, -- only if anti_afk = true: own Idled listener + synthetic click
 	afk_strip  = false, -- only if anti_afk = true: strips the game's Idled/AfkRejoin listeners (most suspicious)
 }
@@ -215,8 +215,8 @@ local PATCH = {
 -- ===== config =====
 -- AUTOLOAD_CONFIG = false  -> saved toggle states are NEVER loaded; every toggle starts OFF.
 -- SAVE_CONFIG     = false  -> toggle states are NEVER written to the file either.
-local AUTOLOAD_CONFIG = false
-local SAVE_CONFIG = false
+local AUTOLOAD_CONFIG = true
+local SAVE_CONFIG = true
 
 local CONFIG_FILE = "RYH_Xain01_config.txt"
 local CONFIG_HEADER = "#RYH_Xain01 config v1"
