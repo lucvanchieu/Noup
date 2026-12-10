@@ -203,7 +203,7 @@ local toggles = {}
 -- ===== DEBUG FLAGS: all OFF by default. Turn on ONE at a time (rejoin in between)
 -- to find which patch makes gold drop to 0. =====
 local PATCH = {
-	roll_speed = false, -- lowers roll cooldown to 0.08s
+	roll_speed = true, -- lowers roll cooldown to 0.08s
 	kill_speed = false, -- shortens Creature.DEATH / FastClear.STRIKE
 	auto_roll  = false, -- script drives Roller.roll when the game's Auto Roll is on
 	spin       = false, -- getgc scan, instant Grades/Traits spin
