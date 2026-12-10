@@ -206,7 +206,7 @@ local PATCH = {
 	roll_speed = true, -- lowers roll cooldown to 0.08s
 	kill_speed = true, -- shortens Creature.DEATH / FastClear.STRIKE
 	auto_roll  = true, -- script drives Roller.roll when the game's Auto Roll is on
-	spin       = false, -- getgc scan, instant Grades/Traits spin
+	spin       = true, -- getgc scan, instant Grades/Traits spin
 	anti_afk   = false, -- strips the game's Idled/AfkRejoin listeners
 }
 
