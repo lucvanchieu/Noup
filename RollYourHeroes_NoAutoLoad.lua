@@ -1173,7 +1173,7 @@ local function watchQuests()
 end
 
 -- Grade / Trait
-local SPIN = 0.01 -- Grades/Traits roll animation tick (game default: time 0.5, fast 0.03, slow 0.1)
+local SPIN = 0.001 -- Grades/Traits roll animation tick (game default: time 0.5, fast 0.03, slow 0.1)
 local GRADES_TITLE = "grades"
 local TRAITS_TITLE = "traits"
 
