@@ -2387,7 +2387,7 @@ task.spawn(function()
 	end
 
 	-- Allowed range: 0.01 up to the game's own normal value
-	local MIN_VALUE = 0.01
+	local MIN_VALUE = 0.001
 	local function hiRoll()
 		local value = UpgradesMod and UpgradesMod.ROLL_TIME
 		return type(value) == "number" and value or 2.5
